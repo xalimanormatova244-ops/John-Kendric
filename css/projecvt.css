@@ -1,0 +1,50 @@
+.my-project{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 45px;
+color: #fff;
+ animation-name:my;
+    animation-duration: 0.5s;
+    animation-delay: 3s;
+    animation-iteration-count: infinite;
+}
+@keyframes my {
+    0% {
+    transform: translateY(0);
+}
+50% {
+    transform: translateY(-10px);
+}
+100% {
+    transform: translateY(0);
+}
+    }
+
+.last{
+font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 45px;
+color: var(--blue);
+}
+.div-my{
+    padding-top: 102px;
+    text-align: center;
+    padding-bottom: 160px;
+}
+.comp{
+    border-radius: 20px;
+    transition: 300ms all ease;
+ }
+ .comp:hover{
+    transition: 300ms all ease;
+    transform: translateY(-20px);
+    background-color: #45159260;
+ }
+ .my-img{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding-top: 40px;
+ }

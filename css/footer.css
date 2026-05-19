@@ -1,0 +1,26 @@
+.footer{
+    display: flex;
+    align-items: center;
+    padding: 13px;
+    background-color: var(--input-bg);
+}
+.rights{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.copy{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+color: #fff;
+}
+.up{
+    transition: 300ms all ease;
+}
+.up:hover{
+    transition: 300ms all ease;
+    transform: translateY(-40px);
+    background-color: #096b9c60;
+}

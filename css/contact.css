@@ -1,0 +1,29 @@
+.my-con{
+font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 45px;
+color: #fff;
+text-align: center;
+}
+.blue{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 45px;
+color: var(--blue);
+}
+.come-accross{
+    padding-top: 102px;
+}
+.label{
+    display: flex;
+    width: 343px;
+}
+.input-box{
+    display: flex;
+    width: 700px;
+    align-items: center;
+    border: none;
+    color: #757575;
+}

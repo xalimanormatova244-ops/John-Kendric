@@ -1,0 +1,123 @@
+.left-meet {
+    display: flex;
+   gap: 200px;
+    
+    margin: auto;
+   
+}
+.meet{
+    display: flex;
+    
+}
+.img{
+    margin-top: 100px;
+}
+.hello {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    color: #fff;
+    animation-name:hello;
+    animation-duration: 0.5s;
+    animation-delay: 3s;
+    animation-iteration-count: infinite;
+}
+@keyframes hello {
+    0% {
+    transform: translateY(0);
+}
+50% {
+    transform: translateY(-10px);
+}
+100% {
+    transform: translateY(0);
+}
+    
+}
+
+.name {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 56px;
+    color: #fff;
+    animation-name:name;
+    animation-duration: 0.5s;
+    animation-delay: 3s;
+    animation-iteration-count: infinite;
+}
+@keyframes name {
+    0% {
+    transform: translateY(0);
+}
+50% {
+    transform: translateY(-10px);
+}
+100% {
+    transform: translateY(0);
+}
+    }
+
+
+.explain {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    color: var(--blue);
+}
+
+.main {
+    background-color: var(--bg-color);
+}
+.upload {
+        width: 176px;
+    box-shadow: 0px 0px 10px 0px #00EEFF;
+    border-radius: 40px;
+    border: none;
+    color: var(--bg-color);
+    background-color: var(--blue);
+    padding: 11px;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+      cursor: pointer;
+    font-size: 16px;
+    margin-top: 31px;
+    transition: 300ms all ease;
+}
+.upload:hover{
+        transition: 300ms all ease;
+    transform: translateY(-20px);
+    background-color: #fff;
+    box-shadow: 0px 0px 10px 0px #00EEFF;
+
+}
+.introduction{
+    padding-top: 220px;
+  
+    gap: 5px;
+}
+.logo{
+    display: flex;
+    flex-direction: row;
+    gap: 17px;
+    margin-top: 31px;
+}
+
+.lorem{
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+
+color: #fff;
+ margin-top: 21px;
+}
+@media only screen and (max-width:720px) {
+    .left-meet {
+        display: block;
+    }
+
+   
+}
